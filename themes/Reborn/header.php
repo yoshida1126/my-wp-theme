@@ -11,7 +11,7 @@
     <header id="header">
       <h1 class="header-logo">
         <a href="<?php echo esc_url(home_url()); ?>">
-          <img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/images/Reborn Nagasakiロゴデザイン.png" alt="<?php bloginfo('name'); ?>">
+          <img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/images/reborn-nagasaki.png" alt="<?php bloginfo('name'); ?>">
         </a>
       </h1>
       <nav class="nav-pc">
@@ -25,8 +25,8 @@
       </nav>
       <div class="sns-links">
         <ul>
-          <li><a href="https://lin.ee/pSCtpiB"><img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/images/LINEアイコン.png" alt="LINEアイコン"></a></li>
-          <li><a href="https://www.instagram.com/reborn_nagasaki"><img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/images/Instagramアイコン.png" alt="Instagramアイコン"></a></li>
+          <li><a href="https://lin.ee/pSCtpiB"><img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/images/LINE.png" alt="LINEアイコン"></a></li>
+          <li><a href="https://www.instagram.com/reborn_nagasaki"><img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/images/Instagram.png" alt="Instagramアイコン"></a></li>
         </ul>
       </div>
 
@@ -40,8 +40,8 @@
         ?>
         <div class="sp-sns-links">
           <ul>
-            <li><a href="https://lin.ee/pSCtpiB"><img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/images/LINEアイコン.png" alt="LINEアイコン"></a></li>
-            <li><a href="https://www.instagram.com/reborn_nagasaki"><img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/images/Instagramアイコン.png" alt="Instagramアイコン"></a></li>
+            <li><a href="https://lin.ee/pSCtpiB"><img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/images/LINE.png" alt="LINEアイコン"></a></li>
+            <li><a href="https://www.instagram.com/reborn_nagasaki"><img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/images/Instagram.png" alt="Instagramアイコン"></a></li>
           </ul>
         </div>
       </nav>
