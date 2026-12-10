@@ -4,7 +4,7 @@
       <h1>お問い合わせ</h1>
       <div class="container">
         <p><span class="accent">※</span> お問い合わせの内容によっては、回答までにお時間をいただく場合がございます。</p>
-        <p><span class="accent">※</span><a href=""> プライバシーポリシー</a>の内容に同意してから送信してください。</p>
+        <p><span class="accent">※</span><a href="https://reborn-nagasaki.kodai-yoshida.dev/privacy-policy/"> プライバシーポリシー</a>の内容に同意してから送信してください。</p>
         <form action="submit" method="post">
           <div>
             <label for="name">お名前</label>
