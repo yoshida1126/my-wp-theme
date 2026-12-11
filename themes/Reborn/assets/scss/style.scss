@@ -516,6 +516,11 @@ section {
     }
 }
 
+.page-id-6 #footer {
+    margin: 0;
+    border: none;
+}
+
 .underline-fade-up {
     position: relative;
     display: inline-block;
@@ -570,7 +575,7 @@ section {
 @media screen and (max-width: 1400px) {
     .news {
         img {
-            top: 87%;
+            top: 92%;
             right: 50%;
             transform: translateX(50%);
             width: 250px;
@@ -578,8 +583,8 @@ section {
         }
     }
 
-    #footer {
-        margin-top: 100px;
+    .home #footer {
+        margin-top: 150px;
     }
 }
 
@@ -841,6 +846,12 @@ section {
         }
     }
 
+    .news {
+        img {
+            top: 90%;
+        }
+    }
+
     .about {
         padding: 10px;
         p {
@@ -912,7 +923,7 @@ section {
     }
 }
 
-    #footer {
-        margin-top: 80px;
+    .home #footer {
+            margin-top: 100px;
     }
 }
