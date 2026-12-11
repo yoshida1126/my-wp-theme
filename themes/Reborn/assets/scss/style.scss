@@ -794,7 +794,8 @@ section {
                 font-size: 20px;
             }
             h3 {
-                width: 60%;
+                max-width: 750px;
+                padding: 0 10px;
                 font-size: 16px;
             }
 
@@ -840,8 +841,15 @@ section {
         }
     }
 
-    .about p {
-        font-size: 14px;
+    .about {
+        padding: 10px;
+        p {
+            font-size: 16px;
+        }
+
+        .about-text {
+            max-width: 700px;
+        }
     }
 
     .contact {
