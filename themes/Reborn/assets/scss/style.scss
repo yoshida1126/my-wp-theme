@@ -133,7 +133,7 @@ main {
     }
 }
 
-.page-about main, .single-post main, .archive main, .page-cost main, .page-contact main {
+.page-about main, .single-post main, .archive main, .page-cost main, .page-contact main, .page-privacy-policy main {
     margin-top: 0;
 }
 
@@ -569,7 +569,7 @@ section {
 .privacy-policy {
     .text {
         max-width: 800px;
-        padding: 0 30px;
+        padding: 0 20px;
         text-align: left;
         h1 {
             text-decoration: none;
@@ -1093,7 +1093,6 @@ section {
     }
 
     .contact {
-        padding-top: 30px;
         .container {
             p {
                 font-size: 16px;
@@ -1130,9 +1129,9 @@ section {
 
     .privacy-policy {
         .text h1 {
-                font-size: 24px;
-                font-weight: 400;
-                margin-bottom: 30px;
+            font-size: 24px;
+            font-weight: 400;
+            margin-bottom: 30px;
         }
         h2 {
             font-size: 18px;

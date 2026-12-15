@@ -113,7 +113,7 @@ main h1 {
   text-underline-offset: 4px;
 }
 
-.page-about main, .single-post main, .archive main, .page-cost main, .page-contact main {
+.page-about main, .single-post main, .archive main, .page-cost main, .page-contact main, .page-privacy-policy main {
   margin-top: 0;
 }
 
@@ -541,7 +541,7 @@ section {
 
 .privacy-policy .text {
   max-width: 800px;
-  padding: 0 30px;
+  padding: 0 20px;
   text-align: left;
 }
 .privacy-policy .text h1 {
@@ -983,9 +983,6 @@ section {
   }
   .about .about-text {
     max-width: 700px;
-  }
-  .contact {
-    padding-top: 30px;
   }
   .contact .container p {
     font-size: 16px;
