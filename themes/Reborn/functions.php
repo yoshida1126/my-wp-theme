@@ -57,3 +57,12 @@
     return $atts;
 }
 add_filter( 'nav_menu_link_attributes', 'add_custom_nav_link_class', 10, 4 );
+
+function add_page_slug_body_class( $classes ) {
+    if ( is_page() ) {
+        global $post;
+        $classes[] = 'page-' . $post->post_name;
+    }
+    return $classes;
+}
+add_filter( 'body_class', 'add_page_slug_body_class' );

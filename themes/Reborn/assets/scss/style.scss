@@ -497,10 +497,98 @@ section {
     }
 }
 
+.page-cost {
+    background: $bg-sub-color;
+}
+
+.cost {
+    display: flex;
+    flex-direction: column;
+    gap: 80px;
+    h1 {
+        text-decoration: none;
+    }
+
+    .reform-area-tabs {
+        max-width: 650px;
+        width: 100%;
+        display: flex;
+        justify-content: space-between;
+        gap: 20px;
+        padding: 0 20px;
+        a {
+            text-align: center;
+            background-color: $bg-color;
+            max-width: 150px;
+            width: 100%;
+            padding: 10px 0;
+            border: .5px solid $text-color;
+            border-radius: 10px;
+            font-size: 20px;
+            font-weight: 600;
+            &:hover {
+                background-color: $primary-color;
+                color :$bg-color;
+                transition: background-color 0.5s ease;
+            }
+        }
+
+        a.active{
+            background-color: $primary-color;
+            color :$bg-color
+        }
+    }
+
+    .renovation-cards {
+        display:none;
+    }
+
+    .renovation-cards.active {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 50px;
+        padding: 0 20px;
+        .renovation-card {
+            max-width: 400px;
+            width: 100%;
+            border-radius: 10px;
+            background-color: $bg-color;
+            img {
+                width: 100%;
+                border-top-left-radius: 10px;
+                border-top-right-radius: 10px;
+            }
+            h2 {
+                font-size: 20px;
+                font-weight: 600;
+                padding-top: 20px;
+                padding-bottom: 20px;
+            }
+            p {
+                font-size: 18px;
+                font-weight: 600;
+                padding-bottom: 20px;
+                color: $accent-color;
+            }
+            h2, p {
+                text-align: center;
+            }
+        }
+    }
+    
+    .caution {
+        font-size: 14px;
+        padding: 0 30px;
+        a {
+            color: #0076CA;
+            border-bottom: 1px solid #0076CA;
+        }
+    }
+}
+
 #footer {
     display: flex;
     justify-content: space-between;
-    margin-top: 50px;
     padding: 50px 100px;
     border-top: .5px solid $primary-color;
     color: $primary-color;
@@ -517,9 +605,12 @@ section {
     }
 }
 
-.page-id-6 #footer {
-    margin: 0;
-    border: none;
+.page-about #footer {
+    background: $bg-sub-color;
+}
+
+.page-cost#footer, .page-about#footer {
+    background: $bg-sub-color;
 }
 
 .underline-fade-up {
@@ -901,11 +992,10 @@ section {
     }
 
     .privacy-policy {
-    .text {
-        h1 {
-            font-size: 24px;
-            font-weight: 400;
-            margin-bottom: 30px;
+        .text h1 {
+                font-size: 24px;
+                font-weight: 400;
+                margin-bottom: 30px;
         }
         h2 {
             font-size: 18px;
@@ -922,7 +1012,24 @@ section {
             }
         }
     }
-}
+
+    .cost {
+        .reform-area-tabs {
+            a {
+                font-size: 18px;
+            }
+        }
+
+        .renovation-cards.active {
+            grid-template-columns: repeat(1, 1fr);
+            h2 {
+                font-size: 18px;
+            }
+            p {
+                font-size: 16px;
+            }
+        }
+    }
 
     .home #footer {
             margin-top: 100px;
