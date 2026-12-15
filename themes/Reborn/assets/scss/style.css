@@ -937,18 +937,18 @@ section {
   .news img {
     top: 90%;
   }
-  .container {
+  .l-container {
     flex-direction: column;
   }
-  .container main {
+  .l-container main {
     width: 100%;
     margin: 70px auto;
     padding: 0 20px;
   }
-  .container main h1 {
+  .l-container main h1 {
     font-size: 24px;
   }
-  .container aside {
+  .l-container aside {
     margin-top: 0;
     padding: 0 20px;
     width: 100%;
