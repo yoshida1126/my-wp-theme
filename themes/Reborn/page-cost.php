@@ -76,7 +76,7 @@
     <p class="caution">
       ※掲載している費用は参考価格です。建物の状態や施工範囲、使用する材料などによって費用は異なります。
       正確な金額は現地調査・お見積もりにてご案内いたします。<br>
-      また、掲載しているリフォーム箇所以外についても、お気軽にご相談ください。<a href="file:///Users/yoshidakoudai/Documents/Reborn/contact.html">お問い合わせフォーム</a>や<a href="https://lin.ee/pSCtpiB">LINE</a>からお問い合わせいただけます。
+      また、掲載しているリフォーム箇所以外についても、お気軽にご相談ください。<a href="https://reborn-nagasaki.kodai-yoshida.dev/contact/">お問い合わせフォーム</a>や<a href="https://lin.ee/pSCtpiB">LINE</a>からお問い合わせいただけます。
     </p>
   </section>
 </main>
