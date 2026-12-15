@@ -1,5 +1,5 @@
 <?php get_header(); ?>
-<div class="container">
+<div class="l-container">
   <main class="main">
     <?php if(have_posts()): ?>
       <?php
