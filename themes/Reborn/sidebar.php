@@ -16,29 +16,21 @@
     <h2>最近の投稿</h2>
     <ul>
       <?php
-        $args = array (
-          'post_type'      => 'news',
-          'posts_per_page' => '5',
+        $reborn_args = array(
+          'post_type'      => 'post',
+          'posts_per_page' => 4,
         );
-        $news_query = new WP_Query($args);
-        if($news_query->have_posts()) :
+        $reborn_news_query = new WP_Query($reborn_args);
+        if($reborn_news_query->have_posts()):
       ?>
         <?php
-          while($news_query->have_posts()) :
-          $news_query->the_post();
+          while($reborn_news_query->have_posts()):
+            $reborn_news_query->the_post();
         ?>
           <li>
             <a href="<?php the_permalink(); ?>">
               <div class="meta">
                 <p><?php echo get_the_date(); ?></p>
-                <?php
-	              $terms = get_the_terms(get_the_ID(), 'news-type');
-                  if ($terms && !is_wp_error($terms)):
-                ?>
-                  <?php foreach($terms as $term): ?>
-                    <p class="tag"><?php echo $term->name; ?></p>
-                  <?php endforeach; ?>
-                <?php endif; ?>
               </div>
               <p><?php the_title(); ?></p>
             </a>

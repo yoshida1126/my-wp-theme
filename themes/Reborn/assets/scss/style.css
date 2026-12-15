@@ -375,6 +375,7 @@ section {
 .container main article.post .content-header .content-meta {
   display: flex;
   justify-content: space-between;
+  margin-bottom: 20px;
 }
 .container main article.post .content-header .content-meta a {
   background: #EDE7E0;
