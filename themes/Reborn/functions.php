@@ -66,3 +66,10 @@ function add_page_slug_body_class( $classes ) {
     return $classes;
 }
 add_filter( 'body_class', 'add_page_slug_body_class' );
+
+function custom_archives_link($link_html) {
+    $link_html = preg_replace( '/<\/a>\s*(&nbsp;)\((\d+)\)/', '<span class="post-count"> ($2)</span></a>', $link_html );
+    return $link_html;
+}
+
+add_filter( 'get_archives_link', 'custom_archives_link' );

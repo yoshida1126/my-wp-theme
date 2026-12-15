@@ -351,6 +351,7 @@ section {
             font-size: 18px;
             font-weight: 300;
             padding: 30px 0;
+            border-bottom: 1px dashed $text-color;
             dt {
                 font-weight: 300;
                 white-space: nowrap;
@@ -368,6 +369,94 @@ section {
         right: 1%;
         width: 300px;
         height: auto;
+    }
+}
+
+.container {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    max-width: 1200px;
+    height: fit-content;
+    margin: 30px auto 100px auto;
+    h1 {
+        text-decoration: none;
+        font-size: 28px;
+        margin-bottom: 20px;
+    }
+    main {
+        width: 60%;
+        margin-right: 30px;
+        padding-left: 30px;
+        article.post {
+            .content-header {
+                width: fit-content;
+                .content-meta {
+                    display: flex;
+                    justify-content: space-between;
+                    a {
+                        background: $bg-sub-color;
+                        border-radius: 10px;
+                        padding: 2px 5px;
+                        font-size: 14px;
+                        font-weight: 400;
+                        margin-right: 20px;
+                    }
+                    a.content-meta-date {
+                        background: none;
+                    }
+                }
+            }
+        }
+        li {
+            border-bottom: 1px dashed $text-color;
+            padding: 20px 10px;
+            .meta {
+                display: flex;
+                margin-bottom: 2px;
+                gap: 20px;
+                span {
+                    background: $bg-sub-color;
+                    border-radius: 10px;
+                    padding: 0 5px;
+                }
+            }
+        }
+        li:first-child {
+            padding-top: 0;
+        }
+        .nav-links {
+            margin-top: 30px;
+            .page-numbers {
+                margin-right: 10px;
+            }
+        }
+    }
+    aside {
+        width: calc(100% - 60% - 30px);
+        margin-top: 100px;
+        padding-right: 30px;
+        h2 {
+            width: fit-content;
+            font-size: 20px;
+            font-weight: 600;
+        }
+        li {
+            border-bottom: 1px dashed $text-color;
+            a {
+                display: block;
+                text-align: left;
+                padding: 15px 10px;
+            }
+            .meta {
+                display: flex;
+                align-items: center;
+            }
+            .meta p:nth-of-type(2) {
+                font-size: 14px;
+                margin-left: 20px;
+            }
+        }
     }
 }
 
@@ -941,6 +1030,25 @@ section {
     .news {
         img {
             top: 90%;
+        }
+    }
+
+    .container {
+        flex-direction: column;
+
+        main {
+            width: 100%;
+            margin: 70px auto;
+            padding: 0 20px;
+            h1 {
+                font-size: 24px;
+            }
+        }
+
+        aside {
+            margin-top: 0;
+            padding: 0 20px;
+            width: 100%;
         }
     }
 
