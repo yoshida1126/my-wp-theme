@@ -41,5 +41,17 @@
         ?>
       <?php endif; ?>
     </ul>
+    <div class="archive-aside">
+      <h2 class="archive-title">月別一覧</h2>
+      <ul>
+        <?php
+          wp_get_archives([
+            'type'            => 'monthly',
+            'limit'           => 10,
+            'show_post_count' => true,
+          ]);
+        ?>
+      </ul>
+    </div>
   <?php endif; ?>
 </aside>

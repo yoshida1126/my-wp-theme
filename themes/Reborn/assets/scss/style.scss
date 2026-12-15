@@ -117,7 +117,6 @@ body {
     margin-top: 130px;
     padding: 0 30px;
     width: 100%;
-    height: 80px;
     color: $primary-color;
 }
 
@@ -134,8 +133,12 @@ main {
     }
 }
 
-.page-about main, .single-post main, .archive main, .page-cost main, .page-contact main{
+.page-about main, .single-post main, .archive main, .page-cost main, .page-contact main {
     margin-top: 0;
+}
+
+.error404 main {
+    margin-top: 50px;
 }
 
 .main-visual {
@@ -379,9 +382,8 @@ section {
     display: flex;
     justify-content: space-between;
     width: 100%;
-    max-width: 1200px;
     height: fit-content;
-    margin: 30px auto 100px auto;
+    margin: 80px auto 100px auto;
     h1 {
         text-decoration: none;
         font-size: 28px;
@@ -460,6 +462,10 @@ section {
                 margin-left: 20px;
             }
         }
+    }
+
+    .archive-aside {
+        margin-top: 50px;
     }
 }
 
@@ -675,6 +681,21 @@ section {
             color: #0076CA;
             border-bottom: 1px solid #0076CA;
         }
+    }
+}
+
+.not-found {
+    margin-bottom: 100px;
+    padding: 0 30px;
+
+    h1 {
+        text-decoration: none;
+        margin-bottom: 30px;
+    }
+
+    a {
+        color: #0076CA;
+        border-bottom: 1px solid #0076CA;
     }
 }
 
@@ -1038,10 +1059,10 @@ section {
 
     .l-container {
         flex-direction: column;
+        margin-top: 50px;
 
         main {
             width: 100%;
-            margin: 70px auto;
             padding: 0 20px;
             h1 {
                 font-size: 24px;
