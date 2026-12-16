@@ -400,16 +400,23 @@ section {
                     display: flex;
                     justify-content: space-between;
                     margin-bottom: 20px;
+                    align-items: center;
                     a {
-                        background: $bg-sub-color;
+                        background: $primary-color;
+                        color: $bg-color;
                         border-radius: 10px;
                         padding: 2px 5px;
-                        font-size: 14px;
+                        font-size: 13px;
                         font-weight: 400;
                         margin-right: 20px;
+                        padding: 0 6px;
+                        height: 1.3rem;
                     }
                     a.content-meta-date {
+                        font-size: 14px;
+                        padding: none;
                         background: none;
+                        color: $text-color;
                     }
                 }
             }
@@ -419,12 +426,16 @@ section {
             padding: 20px 10px;
             .meta {
                 display: flex;
+                align-items: center;
                 margin-bottom: 2px;
                 gap: 20px;
                 span {
-                    background: $bg-sub-color;
+                    background: $primary-color;
+                    color: $bg-color;
+                    font-size: 12px;
                     border-radius: 10px;
                     padding: 0 5px;
+                    height: 1.2rem;
                 }
             }
         }
