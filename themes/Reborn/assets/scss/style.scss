@@ -395,7 +395,6 @@ section {
         padding-left: 30px;
         article.post {
             .content-header {
-                width: fit-content;
                 .content-meta {
                     display: flex;
                     justify-content: space-between;
@@ -408,7 +407,6 @@ section {
                         padding: 2px 5px;
                         font-size: 13px;
                         font-weight: 400;
-                        margin-right: 20px;
                         padding: 0 6px;
                         height: 1.3rem;
                     }
