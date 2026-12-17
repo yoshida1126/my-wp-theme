@@ -81,6 +81,13 @@
       $reborn_args = array(
         'post_type'      => 'post',
         'posts_per_page' => 4,
+        'tax_query'      => array(
+          array(
+            'taxonomy' => 'category',
+            'field'    => 'slug',
+            'terms'    => array( 'news' ),
+          ),
+        ),
       );
       $reborn_news_query = new WP_Query($reborn_args);
       if($reborn_news_query->have_posts()):
