@@ -445,7 +445,7 @@ section {
         }
     }
     aside {
-        max-width: 800px;
+        width: 80%;
         margin: 100px auto 0 auto;
         h2 {
             width: fit-content;
@@ -472,12 +472,7 @@ section {
 }
 
 .category .l-container, .archive .l-container {
-    .main {
-        max-width: 800px;
-    }
-
     aside {
-        max-width: 800px;
         margin: auto;
         margin-top: 50px;
     }
