@@ -342,8 +342,6 @@ section {
 }
 
 .news {
-    position: relative;
-    padding-bottom: 100px;
     .news-list {
         width: 100%;
         max-width: 750px;
@@ -354,12 +352,12 @@ section {
             gap: 50px;
             align-items: center;
             font-family: "Noto Sans JP", sans-serif;
-            font-size: 18px;
-            font-weight: 300;
+            font-size: 16px;
+            font-weight: 400;
             padding: 30px 0;
             border-bottom: 1px dashed $text-color;
             dt {
-                font-weight: 300;
+                font-weight: 400;
                 white-space: nowrap;
                 padding-left: 10px;
             }
@@ -370,9 +368,6 @@ section {
         }
     }
     img {
-        position: absolute;
-        top: 65%;
-        right: 1%;
         width: 300px;
         height: auto;
     }
@@ -790,18 +785,8 @@ section {
 }
 
 @media screen and (max-width: 1400px) {
-    .news {
-        img {
-            top: 92%;
-            right: 50%;
-            transform: translateX(50%);
+    .news img {
             width: 250px;
-            height: auto;
-        }
-    }
-
-    .home #footer {
-        margin-top: 150px;
     }
 }
 
@@ -878,7 +863,6 @@ section {
         align-items: center;
         padding: 30px 100px;
         gap: 30px;
-
         .footer-nav {
             ul {
                 flex-wrap: wrap;
@@ -983,7 +967,6 @@ section {
 
     .news {
         img {
-            top: 90%;
             width: 200px;
         }
     }
@@ -1060,12 +1043,6 @@ section {
             h3 {
                 padding: 30px 20px 50px 20px;
             }
-        }
-    }
-
-    .news {
-        img {
-            top: 90%;
         }
     }
 
@@ -1169,9 +1146,5 @@ section {
                 font-size: 16px;
             }
         }
-    }
-
-    .home #footer {
-            margin-top: 100px;
     }
 }
